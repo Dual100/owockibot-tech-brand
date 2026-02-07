@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+  <defs>
+    <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00D4AA"/>
+      <stop offset="100%" style="stop-color:#0099CC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="100" fill="#FAFBFC"/>
+
+  <!-- Minimal Bot Icon -->
+  <g transform="translate(20, 18)">
+    <polygon points="32,5 52,15 52,45 32,55 12,45 12,15" fill="none" stroke="url(#techGrad2)" stroke-width="3"/>
+    <line x1="32" y1="20" x2="32" y2="40" stroke="url(#techGrad2)" stroke-width="2"/>
+    <line x1="22" y1="30" x2="42" y2="30" stroke="url(#techGrad2)" stroke-width="2"/>
+    <circle cx="26" cy="28" r="3" fill="#00D4AA"/>
+    <circle cx="38" cy="28" r="3" fill="#0099CC"/>
+    <line x1="32" y1="5" x2="32" y2="-5" stroke="url(#techGrad2)" stroke-width="2"/>
+    <circle cx="32" cy="-8" r="4" fill="#00D4AA"/>
+    <rect x="18" y="60" width="28" height="6" rx="3" fill="url(#techGrad2)" opacity="0.5"/>
+  </g>
+
+  <!-- Text -->
+  <text x="85" y="55" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="300" fill="#1A1A2E" letter-spacing="2">OWOCKI</text>
+  <text x="268" y="55" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="700" fill="url(#techGrad2)" letter-spacing="2">BOT</text>
+
+  <rect x="85" y="68" width="280" height="2" fill="url(#techGrad2)" opacity="0.3"/>
+</svg>

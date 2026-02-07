@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="discTech" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00F5D4"/>
+      <stop offset="100%" style="stop-color:#00BBF9"/>
+    </linearGradient>
+    <filter id="discGlow">
+      <feGaussianBlur stdDeviation="4"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="540" fill="#0A0A0F"/>
+
+  <!-- Grid overlay -->
+  <g opacity="0.03">
+    <pattern id="dGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#00F5D4" stroke-width="1"/>
+    </pattern>
+    <rect width="960" height="540" fill="url(#dGrid)"/>
+  </g>
+
+  <!-- Central hexagon bot -->
+  <g transform="translate(480, 200)">
+    <!-- Outer ring -->
+    <polygon points="0,-100 87,-50 87,50 0,100 -87,50 -87,-50" fill="none" stroke="url(#discTech)" stroke-width="3" opacity="0.2"/>
+
+    <!-- Main hexagon -->
+    <polygon points="0,-70 60,-35 60,35 0,70 -60,35 -60,-35" fill="none" stroke="url(#discTech)" stroke-width="4"/>
+
+    <!-- Inner cross -->
+    <line x1="0" y1="-40" x2="0" y2="40" stroke="url(#discTech)" stroke-width="2" opacity="0.5"/>
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="url(#discTech)" stroke-width="2" opacity="0.5"/>
+
+    <!-- Visor bar -->
+    <rect x="-45" y="-22" width="90" height="28" rx="14" fill="#0A0A0F" stroke="url(#discTech)" stroke-width="1.5"/>
+
+    <!-- Eyes with glow -->
+    <circle cx="-18" cy="-8" r="10" fill="url(#discTech)" filter="url(#discGlow)"/>
+    <circle cx="18" cy="-8" r="10" fill="url(#discTech)" filter="url(#discGlow)"/>
+
+    <!-- Eye shine -->
+    <circle cx="-21" cy="-11" r="3" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="15" cy="-11" r="3" fill="#FFFFFF" opacity="0.8"/>
+
+    <!-- Mouth -->
+    <rect x="-25" y="20" width="50" height="6" rx="3" fill="url(#discTech)"/>
+
+    <!-- Antenna -->
+    <line x1="0" y1="-70" x2="0" y2="-95" stroke="url(#discTech)" stroke-width="4"/>
+    <circle cx="0" cy="-102" r="10" fill="#00F5D4" filter="url(#discGlow)"/>
+  </g>
+
+  <!-- Text -->
+  <text x="480" y="350" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="200" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">OWOCKI<tspan font-weight="700" fill="url(#discTech)">BOT</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="480" y="390" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#6B7280" text-anchor="middle" letter-spacing="2">AI BOUNTY BOARD ON BASE</text>
+
+  <!-- Bottom line -->
+  <rect x="280" y="420" width="400" height="2" fill="url(#discTech)" opacity="0.3"/>
+
+  <!-- Stats -->
+  <g transform="translate(480, 470)">
+    <text x="-150" y="0" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="url(#discTech)" text-anchor="middle">BUILD</text>
+    <text x="0" y="0" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="url(#discTech)" text-anchor="middle">SUBMIT</text>
+    <text x="150" y="0" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="url(#discTech)" text-anchor="middle">EARN</text>
+  </g>
+
+  <!-- URL -->
+  <text x="480" y="520" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#00F5D4" text-anchor="middle">bounty.owockibot.xyz</text>
+</svg>
